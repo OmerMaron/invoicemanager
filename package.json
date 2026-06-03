@@ -14,7 +14,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.renderer.json && tsc --noEmit -p tsconfig.main.json",
     "smoke:win": "node scripts/verify-windows-package.cjs",
     "dist": "npm run build && electron-builder",
-    "dist:win": "npm run build && electron-builder --win nsis --x64 && npm run smoke:win",
+    "dist:win": "npm run build && electron-builder --win nsis --x64 --publish never && npm run smoke:win",
     "dist:win:cross": "npm install --no-save --ignore-scripts --force @img/sharp-win32-x64@0.33.5 @img/sharp-libvips-win32-x64@1.2.4 && npm run dist:win",
     "dist:mac:pkg": "npm run build && electron-builder --mac pkg"
   },
